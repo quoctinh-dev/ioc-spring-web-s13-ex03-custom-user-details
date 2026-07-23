@@ -1,0 +1,10 @@
+###
+GET http://localhost:8080/api/v1/employees
+Authorization: Basic user 22d14264-27e6-4892-824b-7a001001a585
+
+###
+GET http://localhost:8080/api/v1/employees
+Authorization: Basic user 4abfe737-b63c-470d-b7a0-54e5758d3206
+
+###
+GET http://localhost:8080/api/v1/auth/test
